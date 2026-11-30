@@ -2,7 +2,7 @@
   "metaData": {
     "name": "BREWLOG coffee dataset",
     "version": 1,
-    "note": "Fill the 'image' field with any https image URL (for example a raw.githubusercontent.com link to a photo in your own repo). Empty means BREWLOG shows its cup illustration."
+    "note": "Photos: 'image' is an https URL. Entries pointing to /images/ need the photo uploaded to that folder of this repository; until then BREWLOG shows its cup illustration."
   },
   "hot": [
     {
@@ -21,7 +21,7 @@
       "ingredients": [
         "Double espresso"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/doppio.jpg"
     },
     {
       "id": 3,
@@ -30,7 +30,7 @@
       "ingredients": [
         "Ristretto shot"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/ristretto.jpg"
     },
     {
       "id": 4,
@@ -50,7 +50,7 @@
         "Double espresso",
         "Hot water"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/long-black.jpg"
     },
     {
       "id": 6,
@@ -70,7 +70,7 @@
         "Espresso",
         "Warm milk"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/cortado.jpg"
     },
     {
       "id": 8,
@@ -80,7 +80,7 @@
         "Double ristretto",
         "Steamed milk"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/flat-white.jpg"
     },
     {
       "id": 9,
@@ -117,16 +117,6 @@
       "image": "https://images.unsplash.com/photo-1607260550778-aa9d29444ce1?auto=format&fit=crop&q=80&w=1887&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     },
     {
-      "id": 12,
-      "title": "Affogato",
-      "description": "A scoop of vanilla ice cream \"drowned\" in a hot shot of espresso. Part dessert, part coffee, and best eaten immediately.",
-      "ingredients": [
-        "Espresso",
-        "Vanilla ice cream"
-      ],
-      "image": ""
-    },
-    {
       "id": 13,
       "title": "Irish Coffee",
       "description": "Hot coffee with Irish whiskey and brown sugar, topped with lightly whipped cream that you drink the coffee through.",
@@ -136,7 +126,7 @@
         "Brown sugar",
         "Whipped cream"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/irish-coffee.jpg"
     },
     {
       "id": 14,
@@ -147,7 +137,7 @@
         "Hot water",
         "Sugar"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/kopi-tubruk.jpg"
     }
   ],
   "iced": [
@@ -160,7 +150,7 @@
         "Cold water",
         "Ice"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/iced-americano.jpg"
     },
     {
       "id": 2,
@@ -197,7 +187,7 @@
         "Caramel sauce",
         "Ice"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/iced-caramel-macchiato.jpg"
     },
     {
       "id": 5,
@@ -208,7 +198,7 @@
         "Water",
         "Ice"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/cold-brew.jpg"
     },
     {
       "id": 6,
@@ -229,7 +219,7 @@
         "Tonic water",
         "Ice"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/espresso-tonic.jpg"
     },
     {
       "id": 8,
@@ -242,19 +232,19 @@
         "Milk",
         "Ice"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/greek-frappe.jpg"
     },
     {
       "id": 9,
       "title": "Es Kopi Susu Gula Aren",
-      "description": "Indonesian iced milk coffee sweetened with palm sugar syrup. Creamy, caramel-like and the drink that started a coffee-shop wave.",
+      "description": "Indonesian iced milk coffee sweetened with palm sugar syrup. Creamy, caramel-like and hugely popular in modern Indonesian coffee shops.",
       "ingredients": [
         "Espresso",
         "Fresh milk",
         "Palm sugar syrup",
         "Ice"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/es-kopi-susu-gula-aren.jpg"
     },
     {
       "id": 10,
@@ -265,7 +255,17 @@
         "Sweetened condensed milk",
         "Ice"
       ],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/vietnamese-iced-coffee.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Affogato",
+      "description": "A cold dessert coffee: a scoop of vanilla ice cream \"drowned\" in a hot shot of espresso. Part dessert, part coffee, and best eaten right away before the ice cream melts.",
+      "ingredients": [
+        "Espresso",
+        "Vanilla ice cream"
+      ],
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/affogato.jpg"
     }
   ]
 }
