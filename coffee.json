@@ -50,7 +50,7 @@
         "Double espresso",
         "Hot water"
       ],
-      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/long-black.jpg"
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/longblack.jpg"
     },
     {
       "id": 6,
@@ -80,7 +80,7 @@
         "Double ristretto",
         "Steamed milk"
       ],
-      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/flat-white.jpg"
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/flatwhite.jpg"
     },
     {
       "id": 9,
@@ -126,7 +126,7 @@
         "Brown sugar",
         "Whipped cream"
       ],
-      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/irish-coffee.jpg"
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/irish_coffee.jpg"
     },
     {
       "id": 14,
@@ -137,7 +137,7 @@
         "Hot water",
         "Sugar"
       ],
-      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/kopi-tubruk.jpg"
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/kopi_tubruk.jpg"
     }
   ],
   "iced": [
@@ -150,7 +150,7 @@
         "Cold water",
         "Ice"
       ],
-      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/iced-americano.jpg"
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/iced_americano.jpg"
     },
     {
       "id": 2,
@@ -187,7 +187,7 @@
         "Caramel sauce",
         "Ice"
       ],
-      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/iced-caramel-macchiato.jpg"
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/iced_caramel_macchiato.jpg"
     },
     {
       "id": 5,
@@ -198,7 +198,7 @@
         "Water",
         "Ice"
       ],
-      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/cold-brew.jpg"
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/coldbrew.jpg"
     },
     {
       "id": 6,
@@ -219,7 +219,7 @@
         "Tonic water",
         "Ice"
       ],
-      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/espresso-tonic.jpg"
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/espresso_tonic.jpg"
     },
     {
       "id": 8,
@@ -232,7 +232,7 @@
         "Milk",
         "Ice"
       ],
-      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/greek-frappe.jpg"
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/greek_frappe.jpg"
     },
     {
       "id": 9,
@@ -244,7 +244,7 @@
         "Palm sugar syrup",
         "Ice"
       ],
-      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/es-kopi-susu-gula-aren.jpg"
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/es_kopi_susu_aren.jpg"
     },
     {
       "id": 10,
@@ -255,7 +255,7 @@
         "Sweetened condensed milk",
         "Ice"
       ],
-      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/vietnamese-iced-coffee.jpg"
+      "image": "https://raw.githubusercontent.com/raihanaldo-lio/brewlog-data/main/images/vietnamese_coffee.jpg"
     },
     {
       "id": 11,
