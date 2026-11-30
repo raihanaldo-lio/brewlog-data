@@ -1,0 +1,271 @@
+{
+  "metaData": {
+    "name": "BREWLOG coffee dataset",
+    "version": 1,
+    "note": "Fill the 'image' field with any https image URL (for example a raw.githubusercontent.com link to a photo in your own repo). Empty means BREWLOG shows its cup illustration."
+  },
+  "hot": [
+    {
+      "id": 1,
+      "title": "Espresso",
+      "description": "A small, concentrated shot pulled under pressure. Thick golden crema, a deep roasted aroma and a long, syrupy finish. The base of almost every other drink here.",
+      "ingredients": [
+        "Espresso"
+      ],
+      "image": "https://images.unsplash.com/photo-1579992357154-faf4bde95b3d?auto=format&fit=crop&q=80&w=1887&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": 2,
+      "title": "Doppio",
+      "description": "Simply a double espresso. Twice the intensity in one small cup, for people who want the full strength without any milk.",
+      "ingredients": [
+        "Double espresso"
+      ],
+      "image": ""
+    },
+    {
+      "id": 3,
+      "title": "Ristretto",
+      "description": "A \"restricted\" espresso pulled with less water. Shorter, sweeter and more concentrated, with less bitterness than a regular shot.",
+      "ingredients": [
+        "Ristretto shot"
+      ],
+      "image": ""
+    },
+    {
+      "id": 4,
+      "title": "Americano",
+      "description": "Espresso lengthened with hot water. A clean, mellow cup that keeps the character of the roast but is easy to sip slowly.",
+      "ingredients": [
+        "Espresso",
+        "Hot water"
+      ],
+      "image": "https://images.unsplash.com/photo-1532004491497-ba35c367d634?auto=format&fit=crop&q=80&w=1887&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": 5,
+      "title": "Long Black",
+      "description": "Hot water first, then a double espresso poured on top so the crema stays intact. Stronger and more aromatic than an Americano.",
+      "ingredients": [
+        "Double espresso",
+        "Hot water"
+      ],
+      "image": ""
+    },
+    {
+      "id": 6,
+      "title": "Macchiato",
+      "description": "A shot of espresso \"marked\" with a spoonful of milk foam. Intense and bold, with just a hint of softness on top.",
+      "ingredients": [
+        "Espresso",
+        "Milk foam"
+      ],
+      "image": "https://images.unsplash.com/photo-1557772611-722dabe20327?auto=format&fit=crop&q=80&w=1887&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": 7,
+      "title": "Cortado",
+      "description": "Espresso \"cut\" with an equal amount of warm milk. It softens the acidity but stays bold and balanced.",
+      "ingredients": [
+        "Espresso",
+        "Warm milk"
+      ],
+      "image": ""
+    },
+    {
+      "id": 8,
+      "title": "Flat White",
+      "description": "A double ristretto with silky, finely textured milk and almost no froth. Stronger and more velvety than a latte.",
+      "ingredients": [
+        "Double ristretto",
+        "Steamed milk"
+      ],
+      "image": ""
+    },
+    {
+      "id": 9,
+      "title": "Cappuccino",
+      "description": "Equal parts espresso, steamed milk and airy foam. Balanced and soft, best enjoyed while the foam is fresh.",
+      "ingredients": [
+        "Espresso",
+        "Steamed milk",
+        "Milk foam"
+      ],
+      "image": "https://images.unsplash.com/photo-1557006021-b85faa2bc5e2?auto=format&fit=crop&q=80&w=1887&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": 10,
+      "title": "Latte",
+      "description": "A generous pour of steamed milk over espresso, finished with a thin layer of foam. Gentle, creamy and endlessly customisable.",
+      "ingredients": [
+        "Espresso",
+        "Steamed milk",
+        "Milk foam"
+      ],
+      "image": "https://images.unsplash.com/photo-1561882468-9110e03e0f78?auto=format&fit=crop&q=60&w=800&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGxhdHRlfGVufDB8fDB8fHww"
+    },
+    {
+      "id": 11,
+      "title": "Mocha",
+      "description": "Espresso, bittersweet chocolate and steamed milk, often topped with whipped cream. Dessert-like without losing the coffee backbone.",
+      "ingredients": [
+        "Espresso",
+        "Chocolate",
+        "Steamed milk",
+        "Whipped cream"
+      ],
+      "image": "https://images.unsplash.com/photo-1607260550778-aa9d29444ce1?auto=format&fit=crop&q=80&w=1887&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": 12,
+      "title": "Affogato",
+      "description": "A scoop of vanilla ice cream \"drowned\" in a hot shot of espresso. Part dessert, part coffee, and best eaten immediately.",
+      "ingredients": [
+        "Espresso",
+        "Vanilla ice cream"
+      ],
+      "image": ""
+    },
+    {
+      "id": 13,
+      "title": "Irish Coffee",
+      "description": "Hot coffee with Irish whiskey and brown sugar, topped with lightly whipped cream that you drink the coffee through.",
+      "ingredients": [
+        "Hot coffee",
+        "Irish whiskey",
+        "Brown sugar",
+        "Whipped cream"
+      ],
+      "image": ""
+    },
+    {
+      "id": 14,
+      "title": "Kopi Tubruk",
+      "description": "Indonesian cowboy-style coffee: finely ground beans are brewed directly in the glass with hot water and sugar. Bold, thick and unfiltered; let the grounds settle before sipping.",
+      "ingredients": [
+        "Finely ground coffee",
+        "Hot water",
+        "Sugar"
+      ],
+      "image": ""
+    }
+  ],
+  "iced": [
+    {
+      "id": 1,
+      "title": "Iced Americano",
+      "description": "Espresso poured over cold water and ice. Crisp, bright and refreshingly bitter, with none of the sweetness of milk drinks.",
+      "ingredients": [
+        "Espresso",
+        "Cold water",
+        "Ice"
+      ],
+      "image": ""
+    },
+    {
+      "id": 2,
+      "title": "Iced Latte",
+      "description": "Chilled espresso and cold milk poured over ice. Smooth, mellow and easy to drink on a warm day.",
+      "ingredients": [
+        "Espresso",
+        "Cold milk",
+        "Ice"
+      ],
+      "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&q=60&w=800&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aWNlZCUyMGxhdHRlfGVufDB8fDB8fHww"
+    },
+    {
+      "id": 3,
+      "title": "Iced Mocha",
+      "description": "Cold milk, chocolate sauce and espresso over ice, usually finished with whipped cream. Rich and sweet.",
+      "ingredients": [
+        "Espresso",
+        "Chocolate sauce",
+        "Cold milk",
+        "Ice",
+        "Whipped cream"
+      ],
+      "image": "https://images.unsplash.com/photo-1642647391072-6a2416f048e5?auto=format&fit=crop&q=60&w=800&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzh8fGljZWQlMjBtb2NoYSUyMGxhdHRlfGVufDB8fDB8fHww"
+    },
+    {
+      "id": 4,
+      "title": "Iced Caramel Macchiato",
+      "description": "Vanilla-sweetened milk over ice, marked with espresso and a caramel drizzle. Layered, sweet and creamy.",
+      "ingredients": [
+        "Espresso",
+        "Cold milk",
+        "Vanilla syrup",
+        "Caramel sauce",
+        "Ice"
+      ],
+      "image": ""
+    },
+    {
+      "id": 5,
+      "title": "Cold Brew",
+      "description": "Coarse grounds steeped in cold water for 12 to 18 hours. Low in acidity, naturally sweet and chocolatey, served over ice.",
+      "ingredients": [
+        "Cold brew coffee",
+        "Water",
+        "Ice"
+      ],
+      "image": ""
+    },
+    {
+      "id": 6,
+      "title": "Nitro Cold Brew",
+      "description": "Cold brew infused with nitrogen and served from a tap. A velvety, cascading pour with a creamy head and no milk needed.",
+      "ingredients": [
+        "Cold brew coffee",
+        "Nitrogen"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Nitro_Cold_Brew.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Espresso Tonic",
+      "description": "A shot of espresso poured over tonic water and ice. Sparkling, citrusy and bittersweet, a surprisingly refreshing summer drink.",
+      "ingredients": [
+        "Espresso",
+        "Tonic water",
+        "Ice"
+      ],
+      "image": ""
+    },
+    {
+      "id": 8,
+      "title": "Greek Frappe",
+      "description": "Instant coffee, sugar and cold water shaken into a thick foam, then poured over ice with a splash of milk. A classic Mediterranean summer coffee.",
+      "ingredients": [
+        "Instant coffee",
+        "Sugar",
+        "Cold water",
+        "Milk",
+        "Ice"
+      ],
+      "image": ""
+    },
+    {
+      "id": 9,
+      "title": "Es Kopi Susu Gula Aren",
+      "description": "Indonesian iced milk coffee sweetened with palm sugar syrup. Creamy, caramel-like and the drink that started a coffee-shop wave.",
+      "ingredients": [
+        "Espresso",
+        "Fresh milk",
+        "Palm sugar syrup",
+        "Ice"
+      ],
+      "image": ""
+    },
+    {
+      "id": 10,
+      "title": "Vietnamese Iced Coffee",
+      "description": "Strong dark-roast coffee dripped slowly through a phin filter onto sweetened condensed milk, then poured over ice (ca phe sua da). Thick, sweet and intense.",
+      "ingredients": [
+        "Dark roast coffee",
+        "Sweetened condensed milk",
+        "Ice"
+      ],
+      "image": ""
+    }
+  ]
+}
